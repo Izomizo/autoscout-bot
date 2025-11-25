@@ -1,0 +1,2 @@
+# autoscout-bot
+Initial commit
